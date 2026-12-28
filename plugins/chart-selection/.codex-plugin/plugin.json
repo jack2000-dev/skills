@@ -1,0 +1,16 @@
+{
+  "name": "chart-selection",
+  "version": "0.1.0",
+  "description": "Match business questions to the right chart type across 8 goals while avoiding misleading visual pitfalls.",
+  "author": {
+    "name": "jack2000-dev",
+    "url": "https://github.com/jack2000-dev"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Chart Selection",
+    "shortDescription": "Pick honest, clear charts for your data",
+    "developerName": "jack2000-dev",
+    "category": "Productivity"
+  }
+}

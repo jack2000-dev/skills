@@ -1,0 +1,16 @@
+{
+  "name": "sql-tuning",
+  "version": "0.1.0",
+  "description": "Audit and rewrite slow or unsafe SQL queries across 8 optimization patterns plus a production safety checklist.",
+  "author": {
+    "name": "jack2000-dev",
+    "url": "https://github.com/jack2000-dev"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SQL Tuning",
+    "shortDescription": "Optimize slow or unsafe SQL queries",
+    "developerName": "jack2000-dev",
+    "category": "Productivity"
+  }
+}

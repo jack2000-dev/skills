@@ -61,6 +61,8 @@ For an unpublished working copy, use the absolute path to this repository as **S
 | [profile-data](skills/data/profile-data/SKILL.md) | data | Profile CSV, Parquet, JSON, or pasted DataFrames with shape, types, nulls, samples, and quality flags |
 | [draft-insight](skills/data/draft-insight/SKILL.md) | data | Turn raw findings and query results into impact-ordered Key Insights with magnitudes and next steps |
 | [write-sql](skills/data/write-sql/SKILL.md) | data | Write clean analytical SQL with CTEs, window functions, explicit grain, and dialect assumptions |
+| [sql-tuning](skills/data/sql-tuning/SKILL.md) | data | Audit and rewrite slow or unsafe SQL queries across 8 optimization patterns plus a safety checklist |
+| [chart-selection](skills/data/chart-selection/SKILL.md) | data | Match analytical questions to the right chart type across 8 goals while avoiding common pitfalls |
 | [invest-mud](skills/finance/invest-mud/SKILL.md) | finance | Build a personal finance and life plan through an interview and analysis |
 | [super-explainer](skills/learning/super-explainer/SKILL.md) | learning | Get a structured explanation with motivation, prerequisites, applications, and sources |
 | [hand-held-teacher](skills/learning/hand-held-teacher/SKILL.md) | learning | Learn interactively through assessment, short lessons, hints, and a quiz |
