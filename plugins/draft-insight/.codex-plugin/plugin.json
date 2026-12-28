@@ -1,0 +1,16 @@
+{
+  "name": "draft-insight",
+  "version": "0.1.0",
+  "description": "Turn raw findings and query results into crisp, impact-ordered Key Insights with magnitudes and next steps.",
+  "author": {
+    "name": "jack2000-dev",
+    "url": "https://github.com/jack2000-dev"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Draft Insight",
+    "shortDescription": "Convert findings into decision-ready key insights",
+    "developerName": "jack2000-dev",
+    "category": "Productivity"
+  }
+}

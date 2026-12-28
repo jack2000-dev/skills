@@ -5,7 +5,23 @@ import argparse
 import json
 from pathlib import Path
 import shutil
+import subprocess
 import sys
+
+
+def _is_gitignored(root, path):
+    if not (root / ".git").exists():
+        return False
+    try:
+        result = subprocess.run(
+            ["git", "-C", str(root), "check-ignore", "-q", str(path.relative_to(root))],
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+            check=False,
+        )
+        return result.returncode == 0
+    except OSError:
+        return False
 
 
 def runtime_files(directory):
@@ -28,6 +44,8 @@ def sync_plugins(root, check):
     marketplace = json.loads((root / ".agents/plugins/marketplace.json").read_text())
     sources = {}
     for skill in (root / "skills").glob("*/*/SKILL.md"):
+        if _is_gitignored(root, skill):
+            continue
         name = skill.parent.name
         if name in sources:
             raise ValueError(f"Duplicate skill folder name: {name}")

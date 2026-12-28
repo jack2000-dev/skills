@@ -1,0 +1,16 @@
+{
+  "name": "profile-data",
+  "version": "0.1.0",
+  "description": "Profile CSV, Parquet, JSON, or pasted DataFrames with shape, dtypes, nulls, samples, and quality flags.",
+  "author": {
+    "name": "jack2000-dev",
+    "url": "https://github.com/jack2000-dev"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Profile Data",
+    "shortDescription": "Inspect shape, types, nulls, and quality flags",
+    "developerName": "jack2000-dev",
+    "category": "Productivity"
+  }
+}

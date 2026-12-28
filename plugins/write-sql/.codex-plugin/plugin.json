@@ -1,0 +1,16 @@
+{
+  "name": "write-sql",
+  "version": "0.1.0",
+  "description": "Write clean analytical SQL with CTEs, window functions, explicit grain, and dialect assumptions.",
+  "author": {
+    "name": "jack2000-dev",
+    "url": "https://github.com/jack2000-dev"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Write SQL",
+    "shortDescription": "Write readable analytical SQL and CTEs",
+    "developerName": "jack2000-dev",
+    "category": "Productivity"
+  }
+}
